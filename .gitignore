@@ -1,0 +1,10 @@
+# Go build files
+*.exe
+*.test
+/bin/
+
+# Go module cache
+vendor/
+
+# OS files
+.DS_Store
